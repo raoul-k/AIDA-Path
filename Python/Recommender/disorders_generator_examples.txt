@@ -1,0 +1,182 @@
+# Major Depressive Disorder
+mdd_generator = [
+   [[{'depressed_mood'}, {'loss_of_interest', 'loss_of_pleasure'}],
+    [{'increased_appetite', 'reduced_appetite', 'weight_gain', 'weight_loss'}, 
+     {'hypersomnia', 'insomnia'},
+     {'psychomotor_agitation', 'psychomotor_retardation'},
+     {'loss_of_energy', 'fatigue'},
+     {'feeling_worthless', 'feeling_excessive_guilt', 'feeling_inappropriate_guilt'},
+     {'diminished_ability_to_concentrate', 'diminished_ability_to_think', 'indecisiveness'},
+     {'recurrent_death_thoughts', 'recurrent_suicidal_ideation', 
+      'plan_for_committing_suicide', 'suicide_attempt'}], (1,0,5)],
+   [{'significant_distress_social_area', 'significant_distress_occupational_area', 
+     'significant_distress_other_important_area', 'significant_impairment_social_area',
+     'significant_impairment_occupational_area', 'significant_impairment_other_important_area'}, 1],
+   [{'not_attributable_to_the_physiological_effects_of_a_substance',
+     'not_attributable_to_the_physiological_effects_of_another_medical_condition'}],
+   [{'not_better_explained_by_schizoaffective_disorder',
+     'not_better_explained_by_schizophrenia',
+     'not_better_explained_by_schizophreniform_disorder',
+     'not_better_explained_by_delusional_disorder',
+     'not_better_explained_by_other_specified_schizophrenia_spectrum',
+     'not_better_explained_by_other_unspecified_schizophrenia_spectrum',
+     'not_better_explained_by_other_psychotic_disorder'}],
+   [{'no_manic_episode', 'no_hypomanic_episode'}, 1]
+] #1_376_583_579 Permutations
+
+gens_generalizedanxiety = [
+    [{'anxiety', 'worry', 'difficulty_to_control_the_worry'}],
+    [{'restlessness','feeling_keyed_up','feeling_on_edge'},
+     {'fatigue'},
+     {'difficulty_concentrating','mind_going_blank'}, 
+     {'irritability'},
+     {'muscle_tension'},
+     {'sleep_disturbance'}, 3],
+    [{'significant_distress_social_area', 'significant_distress_occupational_area', 
+      'significant_distress_other_important_area', 'significant_impairment_social_area', 
+      'significant_impairment_occupational_area', 'significant_impairment_other_important_area'}, 1],
+    [{'not_attributable_to_the_physiological_effects_of_a_substance',
+      'not_attributable_to_the_physiological_effects_of_another_medical_condition'}],
+    [{'not_better_explained_by_panic_disorder',
+      'not_better_explained_by_social_anxiety_disorder',
+      'not_better_explained_by_obsessive_compulsive_disorder',
+      'not_better_explained_by_separation_anxiety_disorder',
+      'not_better_explained_by_posttraumatic_stress_disorder',
+      'not_better_explained_by_anorexia_nervosa',
+      'not_better_explained_by_somatic_symptom_disorder',
+      'not_better_explained_by_body_dysmorphic_disorder',
+      'not_better_explained_by_illness_anxiety_disorder',
+      'not_better_explained_by_schizophrenia',
+      'not_better_explained_by_delusional_disorder'}]
+] #27,090 permutations
+
+generators_schizophrenia = [
+    [[{'delusions'}, {'hallucinations'}, {'disorganized_speech'}],
+     [{'grossly_disorganized_behavior', 'catatonic_behavior'}, {'negative_symptoms'}], (1,0,2)],
+    [{'decreased_level_of_functioning_work'},
+     {'decreased_level_of_functioning_interpersonal_relations'},
+     {'decreased_level_of_functioning_self_care'}, 1],
+    [{'duration_at_least_6_months'}],
+    [{'not_better_explained_by_schizoaffective_disorder',
+      'not_better_explained_by_bipolar_disorder_with_psychotic_features',
+      'not_better_explained_by_autism_spectrum_disorder'}],
+    [{'not_attributable_to_the_physiological_effects_of_a_substance', 
+      'not_attributable_to_the_physiological_effects_of_another_medical_condition'}]
+] #371 permutations
+
+generators_schizoaffective = [
+    [[{'delusions'}, {'hallucinations'}, {'disorganized_speech'}],
+     [{'depressive_episode'}, {'manic_episode'}], (1,0,2)],
+    [{'delusions_for_at_least_2_weeks_without_mood_episode'},
+     {'hallucinations_for_at_least_2_weeks_without_mood_episode'}, 1],
+    [{'mood_symptoms_present_majority_of_total_duration'}],
+    [{'not_attributable_to_the_physiological_effects_of_a_substance', 
+      'not_attributable_to_the_physiological_effects_of_another_medical_condition'}]
+] #75 permutations
+
+generators_schizophreniform = [
+    [[{'delusions'}, {'hallucinations'}, {'disorganized_speech'}],
+     [{'grossly_disorganized_behavior', 'catatonic_behavior'}, {'negative_symptoms'}], (1,0,2)],
+    [{'duration_at_least_1_month', 'duration_less_than_6_months'}],
+    [{'not_better_explained_by_schizoaffective_disorder',
+      'not_better_explained_by_bipolar_disorder_with_psychotic_features'}],
+    [{'not_attributable_to_the_physiological_effects_of_a_substance', 
+      'not_attributable_to_the_physiological_effects_of_another_medical_condition'}]
+] #53 permutations
+
+gens_delusional = [
+    [{'delustions', 'duration_at_least_1_month'}],
+    [{'not_attributable_to_the_physiological_effects_of_a_substance', 
+      'not_attributable_to_the_physiological_effects_of_another_medical_condition',
+      'not_better_explained_by_body_dysmorphic_disorder',
+      'not_better_explained_by_obsessive_compulsive_disorder'}]
+] #1 permutations
+
+gens_speech_sound = [
+    [{'persistent_difficulty_with_speech_sound_production', 
+      'interference_with_speech_intelligibility', 
+      'prevents_verbal_communication_of_messages'}],
+    [{'limitations_in_effective_communication_social_participation',
+      'limitations_in_effective_communication_academic_achievement',
+      'limitations_in_effective_communication_occupational_performance'}, 1],
+    [{'onset_early_developmental_period'}],
+    [{'not_attributable_to_cerebral_palsy', 
+      'not_attributable_to_cleft_palate',
+      'not_attributable_to_deafness', 'not_attributable_to_hearing_loss',
+      'not_attributable_to_traumatic_brain_injury',
+      'not_attributable_to_other_medical_condition'}]
+] #7 permutations
+
+gens_persistent_depressive = [
+    [{'depressed_mood'}],
+    [{'poor_appetite', 'overeating'}, 
+     {'insomnia', 'hypersomnia'},
+     {'fatigue', 'low_energy'},
+     {'low_self_esteem'},
+     {'poor_concentration', 'indecisiveness'},
+     {'hopelessness'}, 2],
+    [{'duration_at_least_2_years'}],
+    [{'no_past_manic_episodes', 'no_past_hypomanic_episode', 'no_past_cyclothymic_disorder'}],
+    [{'not_better_explained_by_schizoaffective_disorder',
+      'not_better_explained_by_schizophrenia',
+      'not_better_explained_by_delusional_disorder'}],
+    [{'not_attributable_to_the_physiological_effects_of_a_substance', 
+      'not_attributable_to_the_physiological_effects_of_another_medical_condition'}],
+    [{'significant_distress_social_area', 'significant_distress_occupational_area', 
+      'significant_distress_other_important_area', 'significant_impairment_social_area', 
+      'significant_impairment_occupational_area', 'significant_impairment_other_important_area'}, 1]
+] #63,567 permutations
+
+gens_panic = [
+    [{'intense_fear','intense_discomfort'}, 1], 
+    [{'palpitations','pounding_heart','accelerated_heart_rate'},
+     {'sweating'},
+     {'trembling','shaking'},
+     {'shortness_of_breath','smothering'},
+     {'feelings_of_choking'},
+     {'chest_pain','discomfort'},
+     {'nausea','abdominal_distress'},
+     {'feeling_dizzy','feeling_unsteady','feeling_light_headed','feeling_faint'},
+     {'chills','heat_sensations'},
+     {'paresthesias'},
+     {'derealization','depersonalization'},
+     {'fear_of_losing_control','fear_of_going_crazy'},
+     {'fear_of_dying'}, 4],
+    [{'persistent_concern_about_additional_panic_attack','persistent_worry_about_additional_panic_attack',
+      'persistent_concern_about_panic_attack_consequences','persistent_worry_about_panic_attack_consequences'},
+     {'maladaptive_change_in_behaviour'}, 1],
+    [{'not_attributable_to_the_physiological_effects_of_a_substance', 
+      'not_attributable_to_the_physiological_effects_of_another_medical_condition'}],
+    [{'not_better_explained_by_social_anxiety_disorder',
+      'not_better_explained_by_specific_phobia',
+      'not_better_explained_by_obsessive_compulsive_disorder',
+      'not_better_explained_by_posttraumatic_stress_disorder',
+      'not_better_explained_by_separation_anxiety_disorder'}]
+] #3,119,485,608 permuts
+
+
+generators_schizophrenia = [
+    [[{'delusions'}, {'hallucinations'}, {'disorganized_speech'}], [{'grossly_disorganized_behavior', 'catatonic_behavior'}, {'negative_symptoms'}], (1,0,2)],
+    [{'decreased_level_of_functioning_work'}, {'decreased_level_of_functioning_self_care'}, {'decreased_level_of_functioning_interpersonal_relations'}, 1],
+    [{'duration_at_least_6_months'}],
+    [{'not_better_explained_by_schizoaffective_disorder', 'not_better_explained_by_bipolar_disorder_with_psychotic_features',
+      'not_better_explained_by_autism_spectrum_disorder'}],
+    [{'not_attributable_to_the_physiological_effects_of_a_substance', 'not_attributable_to_the_physiological_effects_of_another_medical_condition'}]
+]
+
+generators_schizophreniform = [
+    [[{'delusions'}, {'hallucinations'}, {'disorganized_speech'}], [{'grossly_disorganized_behavior', 'catatonic_behavior'}, {'negative_symptoms'}], (1,0,2)],
+    [{'duration_at_least_1_month', 'duration_less_than_6_months'}],
+    [{'not_better_explained_by_schizoaffective_disorder', 'not_better_explained_by_bipolar_disorder_with_psychotic_features'}],
+    [{'not_attributable_to_the_physiological_effects_of_a_substance', 'not_attributable_to_the_physiological_effects_of_another_medical_condition'}]
+]
+
+generators_schizoaffective = [
+    [[{'delusions'}, {'hallucinations'}, {'disorganized_speech'}], [{'depressive_episode'}, {'manic_episode'}], (1,0,2)],
+    [{'delusions_for_at_least_2_weeks_without_mood_episode'}, {'hallucinations_for_at_least_2_weeks_without_mood_episode'}, 1],
+    [{'mood_symptoms_present_majority_of_total_duration'}], 												
+    [{'not_attributable_to_the_physiological_effects_of_a_substance', 'not_attributable_to_the_physiological_effects_of_another_medical_condition'}]
+]
+
+
+
